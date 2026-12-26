@@ -1,0 +1,15 @@
+/build/
+/out/
+/findings/
+
+.vscode/
+.idea/
+*.user
+Thumbs.db
+
+__pycache__/
+*.pyc
+
+/state/
+/auth.json
+/probecraft-auth.json
